@@ -1,0 +1,19 @@
+# Core ingestion & environment
+requests>=2.31.0,<3.0.0
+python-dotenv>=1.0.0,<2.0.0
+
+# Data processing & local analytical layer
+pandas>=2.2.0,<3.0.0
+pyarrow>=15.0.0
+duckdb>=1.1.0
+
+# Optional local dashboard (Final Deliverable demo)
+streamlit>=1.38.0
+
+# Testing
+pytest>=8.0.0
+
+# Databricks / PySpark (install in Databricks Runtime or Linux/Spark env)
+# Note: On Databricks Runtime (DBR 14.3+ / 15.4 LTS), pyspark and delta-spark are pre-installed.
+# pyspark>=3.5.0
+# delta-spark>=3.2.0

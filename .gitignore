@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# Environment & secrets
+.env
+
+# Local databases & runtime landing outputs (keep sample JSON committed)
+landing_zone/*.db
+landing_zone/*.db-journal
+landing_zone/raw_*.json
+landing_zone/raw_*.geojson
+landing_zone/earthquake_weather_*.json
+!landing_zone/sample_earthquake_weather.json
+!landing_zone/.gitkeep
+
+# Spark / Delta local artifacts
+spark-warehouse/
+derby.log
+metastore_db/
+.DS_Store
